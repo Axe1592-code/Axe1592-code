@@ -76,7 +76,7 @@
 - [Stepik: Профессия — Белый Хакер](https://stepik.org/cert/3280964) — С отличием ✅
 - [LearnDB: SQL запросы в СУБД PostgreSQL](https://learndb.ru/check-cert/d5c6af07-112c-43d2-a1aa-503351f35654) — С отличием ✅
 
-## 📂 Проекты (пополняются по мере выполнения и разработки)
+## 📂 Проекты (Пополяняются ⏳)
 - [Первый сайт](https://github.com/Axe1592-code/CSS-HTML-JS) — практика HTML, CSS, JavaScript
 - [module_№1](https://github.com/Axe1592-code/module1) — первые 5 проектов 1 модуля (курс Python, магистратура «Кибербезопасность»)
 - [Api-homework](https://github.com/Axe1592-code/api-homework) — получение данных из публичного API и работа с параметрами запроса (курс Python, магистратура «Кибербезопасность»)
