@@ -1,16 +1,32 @@
-## Hi there 👋
+# 👋 Привет. Меня зовут Александр, я программист и этичный хакер.
 
-<!--
-**Axe1592-code/Axe1592-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔍 Интересуюсь веб-безопасностью, участвую в CTF и Bug Bounty.  
+🛠️ Пишу инструменты на Python и Bash, разрабатываю на Java и работаю с базами данных.  
+🧪 Практикуюсь в изолированных лабораториях на VMware (Kali Linux и Parrot).
 
-Here are some ideas to get you started:
+## 🎓 Образование
+- СПО — Информационные системы (по отраслям) — 09.02.04 — с отличием ✅
+- Бакалавриат — Информатика и вычислительная техника — 09.03.01 — с отличием ✅
+- Магистратура — Кибербезопасность — 10.04.01 — в процессе (выпуск 2028) ⏳
+- Дополнительное профессиональное образование — Java-разработчик с нуля — с отличием ✅
+- Удостоверение о повышении квалификации — Введение в большие данные и искусственный интеллект ✅
+- Удостоверение о повышении квалификации — Современные инструменты цифровизации ✅
+- Удостоверение о повышении квалификации — Машинное обучение ✅
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧰 Навыки
+- **Разведка:** Nmap, Amass, Subfinder, ffuf
+- **Эксплуатация:** Burp Suite, SQLMap, Metasploit
+- **Скриптинг и разработка:** Python, Bash, PowerShell, Java, SQL, PostgreSQL
+- **Инструменты:** NetBeans, Visual Studio, VS Code, DBeaver, SQL Developer
+- **Среды и стенды:** VMware (Kali Linux, Parrot)
+
+## 📂 Избранные проекты (пополняются по мере выполнения и разработки)
+- [Первый сайт](https://github.com/Axe1592-code/CSS-HTML-JS) — практика HTML, CSS, JavaScript
+- [Домашние задания 1 модуля Python (Магистратура)](https://github.com/Axe1592-code/module1) — первые 5 домашних заданий 1 модуля (курс Python, магистратура «Кибербезопасность»)
+- [Домашнее задание №7 Python (Магистратура)](https://github.com/Axe1592-code/api-homework) — получение данных из публичного API и работа с параметрами запроса (курс Python, магистратура «Кибербезопасность»)
+- [Домашнее задание №8 Python (Магистратура)](https://github.com/Axe1592-code/hw_scapy) — изучение Scapy, анализ трафика, эксплуатация XSS и анализ результатов (курс Python, магистратура «Кибербезопасность»)
+- [Домашнее задание №9 Python (Магистратура)](https://github.com/Axe1592-code/events_analysis) — загрузка данных с помощью Pandas, анализ и визуализация данных (курс Python, магистратура «Кибербезопасность»)
+- [Домашнее задание №10 Python (Магистратура)](https://github.com/Axe1592-code/api-homework) — PoC-скрипт для поиска уязвимости CVE-2021-41773 (⚠️ использовать строго в учебных целях) (курс Python, магистратура «Кибербезопасность»)
+
+## 📫 Контакты
+- Telegram: [HackNet](https://t.me/hack_net_1337)
