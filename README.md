@@ -154,7 +154,7 @@
 
 ### 📫 Контакты
 
-[![Telegram](https://img.shields.io/badge/Telegram-@hack__net__1337-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/hack_net_1337)
+[![Telegram](https://img.shields.io/badge/Telegram-HackNet-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/hack_net_1337)
 [![GitHub](https://img.shields.io/badge/GitHub-Axe1592--code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Axe1592-code)
 
 ---
