@@ -84,6 +84,7 @@
 - [Events_analysis](https://github.com/Axe1592-code/events_analysis) — загрузка данных с помощью Pandas, анализ и визуализация данных (курс Python, магистратура «Кибербезопасность»)
 - [CVE-2021-41773](https://github.com/Axe1592-code/CVE-2021-41773) — PoC-скрипт для поиска уязвимости CVE-2021-41773 (⚠️ использовать строго в ЛЕГАЛЬНЫХ и ЗАКОННЫХ целях) (курс Python, магистратура «Кибербезопасность»)
 - [Threat_hunting](https://github.com/Axe1592-code/threat_hunting) — поиск негативных событий через анализ данных с последующей визуализацией (курс Python, магистратура «Кибербезопасность»)
+- [SPECTREv3](https://github.com/Axe1592-code/SPECTREv3) - Автономная платформа для offensive security (⚠️ использовать строго в ЛЕГАЛЬНЫХ и ЗАКОННЫХ целях)
 
 ## 📫 Контакты
 - Telegram: [HackNet](https://t.me/hack_net_1337)
