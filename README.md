@@ -141,6 +141,7 @@
 | [Threat_hunting](https://github.com/Axe1592-code/threat_hunting) | Поиск негативных событий через анализ данных с визуализацией |
 | [SPECTREv3](https://github.com/Axe1592-code/SPECTREv3) | Автономная платформа для offensive security ⚠️ |
 | [Threat Monitor](https://github.com/Axe1592-code/Thread-Monitor) | Проект для автоматизированного сбора, анализа и реагирования на угрозы информационной безопасности. ИТОГОВОЕ ЗАДАНИЕ В МАГИСТРАТУРЕ КУРС PYTHON |
+| [Forensics-PCAP-Analysis](https://github.com/Axe1592-code/Forensics-PCAP-Analysis) | Скрипт для сетевой форензики. Анализ сетевого дампа (PCAP) и извлечение из него ключевых артефактов |
 
 
 <br>
