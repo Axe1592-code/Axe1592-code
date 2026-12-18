@@ -142,6 +142,8 @@
 | [SPECTREv3](https://github.com/Axe1592-code/SPECTREv3) | Автономная платформа для offensive security ⚠️ |
 | [Threat Monitor](https://axe1592-code.github.io/Thread-Monitor/) | Проект для автоматизированного сбора, анализа и реагирования на угрозы информационной безопасности. ИТОГОВОЕ ЗАДАНИЕ В МАГИСТРАТУРЕ КУРС PYTHON |
 | [Forensics-PCAP-Analysis](https://github.com/Axe1592-code/Forensics-PCAP-Analysis) | Скрипт для сетевой форензики. Анализ сетевого дампа (PCAP) и извлечение из него ключевых артефактов |
+| [VT-Intel](https://github.com/Axe1592-code/VT-Intel.git) | Инструмент для проверки репутации IP-адресов через API VirusTotal |
+
 
 
 <br>
